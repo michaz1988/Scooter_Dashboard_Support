@@ -279,7 +279,7 @@ class Scooter:
         speed = 0 if self.lock else int(abs(self.speed_kmh) + 0.5)
         p = [mode, 0 if self.lock else self.battery, light, beep, speed,
              99 if self.alarm else self.fault]
-        return p + ([0x04, 0x91] if g2 else [])
+        return p + ([0x0C, 0x91] if g2 else [])
 
 
 # -------------------------------------------------------------- plain English

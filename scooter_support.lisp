@@ -2751,10 +2751,10 @@
                 (bufset-u8 tx-frame 2 (if (= model 3) 0x08 0x06)) ;Payload length
                 (bufset-u16 tx-frame 3 0x2021) ; Packet is from ESC to BLE
                 (bufset-u16 tx-frame 5 0x6400) ; Packet is from ESC to BLE
-                ; the G2 reply carries two more payload bytes - what they mean is
-                ; not known, these are what a stock G2 sends once it has booted
+                ; G2 EXTRA1/EXTRA2: stock sends 0x04 0x91; bit 3 (0x08) stops
+                ; BLE 1.11.0 bit-banging lever pulses onto the green button line
                 (if (= model 3) {
-                    (bufset-u8 tx-frame 13 0x04)
+                    (bufset-u8 tx-frame 13 0x0C)
                     (bufset-u8 tx-frame 14 0x91)
                 })
                 (set 'rx-hdr 0x5aa5)
