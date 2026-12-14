@@ -62,7 +62,7 @@ One package for everything - the model is stored on the ESC and selected in the 
 
 - **G30** - Ninebot G30 dashboard
 - **M365/1S/PRO2** - Xiaomi M365, 1S, Essential and PRO 2 dashboards
-- **G2** - Ninebot Max G2 dashboard. **Untested** - no G2 hardware has run it yet
+- **G2** - Ninebot Max G2 dashboard
 - **Slave** - secondary ESC in a dual setup, only runs the CAN code server
 
 ### 🛞 Speed modes
