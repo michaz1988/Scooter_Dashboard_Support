@@ -3250,7 +3250,7 @@ Item {
                                             Component.onCompleted: { popup.contentItem.boundsBehavior = Flickable.StopAtBounds; popup.contentItem.interactive = false }
                                             delegate: comboItem
                                             Layout.preferredWidth: 170
-                                            model: ["G30", "M365/1S/PRO2", "Slave", "G2 (untested)"]
+                                            model: ["G30", "M365/1S/PRO2", "Slave", "G2"]
                                             currentIndex: 2
                                             onActivated: root.modelPicked(index)
                                         }
